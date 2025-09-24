@@ -1,0 +1,181 @@
+# ---------------------------------------------
+# OS junk
+# ---------------------------------------------
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+# Linux editors
+*~
+*.swp
+*.swo
+
+# ---------------------------------------------
+# IDE / Editor metadata
+# ---------------------------------------------
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Rider / ReSharper
+.idea/
+.ReSharper*/
+*_ReSharper.*/
+*.DotSettings.user
+
+# VS Code (keep common shared files; ignore the rest)
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+# Ionide (F#)
+.fsac
+
+# ---------------------------------------------
+# Build output / Binaries / Artifacts
+# ---------------------------------------------
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+[Aa]rtifacts/
+out/
+publish/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Ww][Ii][Nn]64/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+
+# Cache / temp
+*.cache
+.cache/
+*.tmp
+tmp/
+temp/
+~$*
+
+# ---------------------------------------------
+# Packages / NuGet
+# ---------------------------------------------
+# Global packages cache is outside repo, but some solutions still use local /packages
+packages/
+# Built packages (uncomment if you WANT to track your produced nupkg)
+*.nupkg
+*.snupkg
+*.nuspec
+
+# ---------------------------------------------
+# Logs / Diagnostics
+# ---------------------------------------------
+*.log
+log/
+logs/
+*.svclog
+
+# Profilers / trace
+*.psess
+*.vsp
+*.vspx
+
+# ---------------------------------------------
+# Testing / Coverage
+# ---------------------------------------------
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+coverage/
+*.opencover.xml
+*.cobertura.xml
+
+# NCrunch
+*.ncrunch*
+.*crunch*.local.xml
+_nCrunch_*
+_*ncrunchsolution*
+
+# ---------------------------------------------
+# Databases / Local storage
+# ---------------------------------------------
+*.mdf
+*.ldf
+*.ndf
+*.db
+*.sqlite
+*.sqlite3
+*.db-shm
+*.db-wal
+
+# ---------------------------------------------
+# Entity Framework Core
+# ---------------------------------------------
+# NOTE: Keep Migrations in source control. Do NOT ignore the Migrations/ folder.
+# Ignore EF compiled bundle outputs if you use 'dotnet ef migrations bundle'
+efbundle
+efbundle.exe
+
+# ---------------------------------------------
+# Config / Secrets
+# ---------------------------------------------
+*.publishsettings
+*.pubxml.user
+Properties/PublishProfiles/*.pubxml.user
+# Azure Functions local settings (contains secrets)
+local.settings.json
+
+# AppSettings local overrides (keep dev files if you want; ignore local/private)
+appsettings.*.local.json
+appsettings.Local*.json
+secrets.*
+
+# ---------------------------------------------
+# Frontend (SPA) inside ASP.NET Core (ClientApp/)
+# ---------------------------------------------
+ClientApp/node_modules/
+**/ClientApp/node_modules/
+ClientApp/dist/
+**/ClientApp/dist/
+ClientApp/build/
+**/ClientApp/build/
+# Environment files (ignore if they contain secrets; track only if intended)
+ClientApp/.env*
+**/ClientApp/.env*
+# Package manager logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ---------------------------------------------
+# Web assets
+# ---------------------------------------------
+# If you restore client libraries via LibMan, ignore restored libs
+wwwroot/lib/
+
+# ---------------------------------------------
+# Sonar / Static analysis
+# ---------------------------------------------
+.sonarqube/
+.scannerwork/
+
+# ---------------------------------------------
+# TFS
+# ---------------------------------------------
+$tf/
+
+# ---------------------------------------------
+# Misc tooling
+# ---------------------------------------------
+StyleCop.Cache
